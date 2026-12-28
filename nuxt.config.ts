@@ -6,7 +6,7 @@ export default defineNuxtConfig({
 
   // For github pages yml
   app: {
-    baseURL: '/'
+    baseURL: '/aedan-portfolio-site-vue'
   },
 
   nitro: {
