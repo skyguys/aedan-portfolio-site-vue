@@ -73,6 +73,8 @@ function imageError(id){
   console.log(id + " had an error when loading.");
 }
 
+// TODO: LINE 141 IS HARD-CODED
+
 </script>
 
 <template>
@@ -138,7 +140,7 @@ function imageError(id){
           data-bs-target="#imagePopupModal"
         >
           <NuxtImg 
-            :src="image.src"
+            :src="image.src.split('/').slice(start=2).join('/')"
             loading="lazy"
             @load="imageLoaded(index)"
             @error="imageError(index)" 
@@ -157,6 +159,8 @@ function imageError(id){
 </template>
 
 <style lang="scss" scoped>
+
+
 
 .modal-content{
   background-color: rgba(25, 25, 25, 0.8);

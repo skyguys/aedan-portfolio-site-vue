@@ -85,7 +85,7 @@ async function getImageData(imageFilePath, relativeFilePathFromPublic){
   const myImage = await loadImage(imageFilePath);
 
   const imageData = {
-    "src": relativeFilePathFromPublic,
+    "src": "/aedan-portfolio-site-vue" + relativeFilePathFromPublic,
     "width": myImage.width,
     "height": myImage.height,
     "ratio": myImage.width / myImage.height
